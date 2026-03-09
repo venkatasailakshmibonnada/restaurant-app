@@ -1,0 +1,140 @@
+.dish-item {
+  display: flex;
+  align-items: flex-start;
+  padding: 20px 0;
+  border-bottom: 1px solid #f0f0f0;
+  gap: 14px;
+}
+
+/* Veg / Non-Veg Icon */
+.veg-icon {
+  width: 20px;
+  height: 20px;
+  border: 2px solid;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.veg-icon.veg {
+  border-color: #0f8a65;
+}
+
+.veg-icon.non-veg {
+  border-color: #c0392b;
+}
+
+.veg-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.veg-icon.veg .veg-dot {
+  background-color: #0f8a65;
+}
+
+.veg-icon.non-veg .veg-dot {
+  background-color: #c0392b;
+}
+
+/* Dish Info */
+.dish-info {
+  flex: 1;
+}
+
+.dish-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 4px;
+}
+
+.dish-price {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333333;
+  margin-bottom: 6px;
+}
+
+.dish-description {
+  font-size: 13px;
+  color: #888888;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+/* Quantity Controls */
+.qty-controls {
+  display: inline-flex;
+  align-items: center;
+  background-color: #0f8a65;
+  border-radius: 30px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.qty-btn {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 6px 14px;
+  line-height: 1;
+  font-family: inherit;
+  transition: background 0.15s;
+}
+
+.qty-btn:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.qty-count {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+  min-width: 24px;
+  text-align: center;
+}
+
+.customizations-text {
+  font-size: 12px;
+  color: #0f8a65;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+.not-available-text {
+  font-size: 13px;
+  color: #c0392b;
+  font-weight: 500;
+  margin-top: 4px;
+}
+
+/* Right side */
+.dish-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.dish-calories {
+  font-size: 13px;
+  color: #e67e22;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.dish-image {
+  width: 130px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}

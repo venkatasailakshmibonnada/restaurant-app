@@ -1,0 +1,307 @@
+/* ===== App Wrapper ===== */
+.restaurant-app {
+  min-height: 100vh;
+  background-color: #fafafa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== Header ===== */
+.header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.restaurant-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a2e;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.cart-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.my-orders-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #444444;
+  margin: 0;
+}
+
+.cart-icon-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.cart-icon {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #e67e22;
+  color: #ffffff;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* ===== Category Tabs ===== */
+.category-tabs {
+  background-color: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+  display: flex;
+  overflow-x: auto;
+  padding: 0 16px;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.category-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.tab-btn {
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  padding: 14px 18px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666666;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  font-family: inherit;
+}
+
+.tab-btn:hover {
+  color: #c0392b;
+}
+
+.tab-btn.active {
+  color: #c0392b;
+  font-weight: 700;
+  border-bottom: 3px solid #c0392b;
+}
+
+/* ===== Dish List ===== */
+.dish-list {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 24px 60px;
+}
+
+/* ===== Dish Item ===== */
+.dish-item {
+  display: flex;
+  align-items: flex-start;
+  padding: 20px 0;
+  border-bottom: 1px solid #f0f0f0;
+  gap: 14px;
+}
+
+/* Veg / Non-Veg Icon */
+.veg-icon {
+  width: 20px;
+  height: 20px;
+  border: 2px solid;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.veg-icon.veg {
+  border-color: #0f8a65;
+}
+
+.veg-icon.non-veg {
+  border-color: #c0392b;
+}
+
+.veg-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.veg-icon.veg .veg-dot {
+  background-color: #0f8a65;
+}
+
+.veg-icon.non-veg .veg-dot {
+  background-color: #c0392b;
+}
+
+/* Dish Info */
+.dish-info {
+  flex: 1;
+}
+
+.dish-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin: 0 0 4px;
+}
+
+.dish-price {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333333;
+  margin: 0 0 6px;
+}
+
+.dish-description {
+  font-size: 13px;
+  color: #888888;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+/* Quantity Controls */
+.qty-controls {
+  display: inline-flex;
+  align-items: center;
+  background-color: #0f8a65;
+  border-radius: 30px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.qty-btn {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 6px 14px;
+  line-height: 1;
+  font-family: inherit;
+  transition: background 0.15s;
+}
+
+.qty-btn:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.qty-count {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+  min-width: 24px;
+  text-align: center;
+  margin: 0;
+}
+
+.qty-count-hidden {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+  font-size: 0;
+}
+
+.customizations-text {
+  font-size: 12px;
+  color: #0f8a65;
+  font-style: italic;
+  margin: 4px 0 0;
+}
+
+.not-available-text {
+  font-size: 13px;
+  color: #c0392b;
+  font-weight: 500;
+  margin: 4px 0 0;
+}
+
+/* Right side */
+.dish-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.dish-calories {
+  font-size: 13px;
+  color: #e67e22;
+  font-weight: 600;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.dish-image {
+  width: 130px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* ===== Loading / Failure States ===== */
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  gap: 16px;
+}
+
+.loader-text {
+  font-size: 16px;
+  color: #666666;
+  margin: 0;
+}
+
+.failure-text {
+  font-size: 16px;
+  color: #c0392b;
+  margin: 0;
+}
+
+.retry-btn {
+  background-color: #0f8a65;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s;
+}
+
+.retry-btn:hover {
+  background-color: #0a6b4e;
+}
