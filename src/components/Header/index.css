@@ -1,0 +1,74 @@
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 16px 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-logo-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.header-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #f5a623;
+  margin: 0;
+}
+
+.header-subtitle {
+  font-size: 14px;
+  color: #616e7c;
+  margin: 4px 0 0 0;
+}
+
+.header-cart-container {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-my-orders {
+  font-size: 16px;
+  font-weight: 600;
+  color: #3e4c59;
+  margin: 0;
+}
+
+.header-cart-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  gap: 8px;
+}
+
+.header-cart-btn {
+  background-color: #f5a623;
+  color: #ffffff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.header-cart-count {
+  background-color: #f5a623;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
